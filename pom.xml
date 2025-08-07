@@ -44,17 +44,17 @@
     </dependency>
 
     <dependency>
-    <groupId>com.holdenkarau</groupId>
-    <artifactId>spark-testing-base_2.12</artifactId>
-    <version>3.3.1_1.5.3</version>
-    <scope>test</scope>
+      <groupId>com.holdenkarau</groupId>
+      <artifactId>spark-testing-base_2.12</artifactId>
+      <version>3.3.1_1.5.3</version>
+      <scope>test</scope>
     </dependency>
 
     <dependency>
-    <groupId>org.scalatest</groupId>
-    <artifactId>scalatest_2.12</artifactId>
-    <version>3.2.18</version>
-    <scope>test</scope>
+      <groupId>org.scalatest</groupId>
+      <artifactId>scalatest_2.12</artifactId>
+      <version>3.2.18</version>
+      <scope>test</scope>
     </dependency>
 
     <!--
@@ -65,18 +65,6 @@
     <scope>test</scope>
     </dependency>
     -->
-
-    <dependency>
-    <groupId>org.apache.logging.log4j</groupId>
-    <artifactId>log4j-api</artifactId>
-    <version>2.22.1</version>
-    </dependency>
-    
-    <dependency>
-    <groupId>org.apache.logging.log4j</groupId>
-    <artifactId>log4j-core</artifactId>
-    <version>2.22.1</version>
-    </dependency>
 
   </dependencies>
 
@@ -160,6 +148,34 @@
         <reportsDirectory>${project.build.directory}/surefire-reports</reportsDirectory>
         <junitxml>.</junitxml>
         <filereports>WDF TestSuite.txt</filereports>
+        <argLine>
+          --add-exports=java.base/java.lang=ALL-UNNAMED
+          --add-exports=java.base/java.lang.invoke=ALL-UNNAMED
+          --add-exports=java.base/java.lang.reflect=ALL-UNNAMED
+          --add-exports=java.base/java.io=ALL-UNNAMED
+          --add-exports=java.base/java.net=ALL-UNNAMED
+          --add-exports=java.base/java.nio=ALL-UNNAMED
+          --add-exports=java.base/java.util=ALL-UNNAMED
+          --add-exports=java.base/java.util.concurrent=ALL-UNNAMED
+          --add-exports=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+          --add-exports=java.base/sun.nio.ch=ALL-UNNAMED
+          --add-exports=java.base/sun.nio.cs=ALL-UNNAMED
+          --add-exports=java.base/sun.security.action=ALL-UNNAMED
+          --add-exports=java.base/sun.util.calendar=ALL-UNNAMED
+          --add-opens=java.base/java.lang=ALL-UNNAMED
+          --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+          --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+          --add-opens=java.base/java.io=ALL-UNNAMED
+          --add-opens=java.base/java.net=ALL-UNNAMED
+          --add-opens=java.base/java.nio=ALL-UNNAMED
+          --add-opens=java.base/java.util=ALL-UNNAMED
+          --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+          --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+          --add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+          --add-opens=java.base/sun.nio.cs=ALL-UNNAMED
+          --add-opens=java.base/sun.security.action=ALL-UNNAMED
+          --add-opens=java.base/sun.util.calendar=ALL-UNNAMED
+        </argLine>
       </configuration>
       <executions>
         <execution>
